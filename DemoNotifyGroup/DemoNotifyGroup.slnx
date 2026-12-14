@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DemoNotifyGroup.vcxproj" Id="c9a874c6-d301-4760-bedf-d9a09c9854bd" />
+</Solution>
